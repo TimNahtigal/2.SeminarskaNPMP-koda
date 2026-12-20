@@ -1,0 +1,170 @@
+{
+ "linear": {
+  "10": {
+   "all_pairs": {
+    "hp": {
+     "l1_w": 0.001,
+     "lr": 0.02,
+     "epsilon": 0.01,
+     "steps": 2.0
+    },
+    "score": 0.6333084457335798,
+    "default_score": 0.4758454500779904,
+    "finished": 12,
+    "configs": 12
+   },
+   "one_step": {
+    "hp": {
+     "l1_w": 0.001,
+     "lr": 0.02,
+     "epsilon": 0.01,
+     "steps": 2.0
+    },
+    "score": 0.6784688229115077,
+    "default_score": 0.4842900334011605,
+    "finished": 12,
+    "configs": 12
+   },
+   "BC": {
+    "hp": {
+     "l1_w": 0.001,
+     "lr": 0.02,
+     "epsilon": 0.01,
+     "steps": 1.0
+    },
+    "score": 0.6702371797930776,
+    "default_score": 0.5593261928617357,
+    "finished": 12,
+    "configs": 12
+   }
+  },
+  "100": {
+   "all_pairs": {
+    "hp": {
+     "l1_w": 0.001,
+     "lr": 0.02,
+     "epsilon": 0.01,
+     "steps": 1.0
+    },
+    "score": 0.3202933221175839,
+    "default_score": 0.2649976435891158,
+    "finished": 12,
+    "configs": 12
+   },
+   "one_step": {
+    "hp": {
+     "l1_w": 0.05,
+     "lr": 0.02,
+     "epsilon": 0.01,
+     "steps": 1.0
+    },
+    "score": 0.27944638074962364,
+    "default_score": 0.26691322962512454,
+    "finished": 12,
+    "configs": 12
+   },
+   "BC": {
+    "hp": {
+     "l1_w": 0.001,
+     "lr": 0.02,
+     "epsilon": 0.01,
+     "steps": 2.0
+    },
+    "score": 0.34134998661603605,
+    "default_score": 0.2847459399325902,
+    "finished": 12,
+    "configs": 12
+   }
+  }
+ },
+ "kernel_svr": {
+  "10": {
+   "all_pairs": {
+    "hp": {
+     "l1_w": 0.005,
+     "rkhs": 0.01,
+     "width_init": 1.0,
+     "lr": 0.005,
+     "epsilon": 0.01,
+     "steps": 1.0
+    },
+    "score": 0.5597665120963168,
+    "default_score": 0.4798993015454228,
+    "finished": 11,
+    "configs": 11
+   },
+   "one_step": {
+    "hp": {
+     "l1_w": 0.005,
+     "rkhs": 0.01,
+     "width_init": 1.0,
+     "lr": 0.005,
+     "epsilon": 0.01,
+     "steps": 1.0
+    },
+    "score": 0.5457514069310941,
+    "default_score": 0.4098203027462926,
+    "finished": 11,
+    "configs": 11
+   },
+   "BC": {
+    "hp": {
+     "l1_w": 0.005,
+     "rkhs": 0.01,
+     "width_init": 1.0,
+     "lr": 0.005,
+     "epsilon": 0.01,
+     "steps": 1.0
+    },
+    "score": 0.5342904837606623,
+    "default_score": 0.453985475585813,
+    "finished": 11,
+    "configs": 11
+   }
+  },
+  "100": {
+   "all_pairs": {
+    "hp": {
+     "l1_w": 0.005,
+     "rkhs": 0.01,
+     "width_init": 3.0,
+     "lr": 0.02,
+     "epsilon": 0.01,
+     "steps": 1.0
+    },
+    "score": 0.2794066027816308,
+    "default_score": 0.26538103989206874,
+    "finished": 8,
+    "configs": 8
+   },
+   "one_step": {
+    "hp": {
+     "l1_w": 0.005,
+     "rkhs": 0.01,
+     "width_init": 3.0,
+     "lr": 0.02,
+     "epsilon": 0.01,
+     "steps": 1.0
+    },
+    "score": 0.2712310799748819,
+    "default_score": 0.2620425495633408,
+    "finished": 8,
+    "configs": 8
+   },
+   "BC": {
+    "hp": {
+     "l1_w": 0.005,
+     "rkhs": 0.01,
+     "width_init": 3.0,
+     "lr": 0.02,
+     "epsilon": 0.01,
+     "steps": 1.0
+    },
+    "score": 0.3178199059087326,
+    "default_score": 0.27561371541004137,
+    "finished": 8,
+    "configs": 8
+   }
+  }
+ }
+}

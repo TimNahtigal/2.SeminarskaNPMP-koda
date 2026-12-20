@@ -1,0 +1,3 @@
+{
+  "command": "python scripts/statistical.py --method z"
+}
